@@ -9,8 +9,8 @@
 # binary that claims it ("No matching profile found"). The CLI inside is linked
 # onto PATH; the bundle stays in the Caskroom.
 cask "secrets" do
-  version "2.8.0"
-  sha256 "9cdc765459b5a0ac00d9eaa4fcd0bb0e1705208c3005cf571746a33387d2316f"
+  version "2.9.0"
+  sha256 "b31ee734aa74729daaa2ac28271c8a5fa97b423fb7513c0f75a8f14b27fb1859"
 
   url "https://github.com/quantum-encoding/secrets-vault/releases/download/v#{version}/secrets-#{version}-macos-arm64.zip"
   name "secrets"
