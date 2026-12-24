@@ -4,8 +4,8 @@
 # sha256 here are rewritten by zdedupe-app/scripts/release.sh on every
 # release. Notarized and stapled.
 cask "zdedupe" do
-  version "1.0.11"
-  sha256 "9217fb4a589b8655e382b77538c54cd9ba4a82233eebd9eee12c18a7618bb41a"
+  version "1.0.12"
+  sha256 "34e5507e0ce1c84d839f47bf08952ed892394b2e44e09524291a9cbecafc7caa"
 
   url "https://quantumencoding.io/updates/zdedupe/#{version}/zdedupe.zip"
   name "zdedupe"
